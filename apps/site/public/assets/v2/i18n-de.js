@@ -2083,7 +2083,7 @@ window.GC_I18N.de = {
   "The 1% COVID-19 levy and the VAT flat rate scheme are abolished, and NHIL and GETFund can now be claimed as input tax.": "Der 1% COVID-19 Abgabe und das Mehrwertsteuer-Flatrate-System werden aufgehoben, und NHIL und GETFund können nun als Vorsteuer geltend gemacht werden.",
   "The 1% COVID-19 levy and the VAT flat rate scheme were abolished from 1 January 2026.": "Der 1% COVID-19 Abgabe und das Mehrwertsteuer-Flatrate-System wurden ab 1. Januar 2026 aufgehoben.",
   "The 24-Hour Economy program and a new Afreximbank project facility target factories, logistics and export parks.": "Das 24-Stunden-Ökonomie-Programm und eine neue Afreximbank-Projektfinanzierung richten sich an Fabriken, Logistik- und Exportparks.",
-  "The Bank of Ghana policy rate is 14%.": "Der Leitzins der Bank of Ghana beträgt 14%.",
+  "The Bank of Ghana policy rate is 11%.": "Der Leitzins der Bank of Ghana beträgt 11%.",
   "The BoG named the following as areas where residents may not quote, invoice or accept payment in foreign currency:": "Die BoG bezeichnet die folgenden Bereiche, in denen Einwohner keine Preise angeben, Rechnungen stellen oder Zahlungen in Fremdwährung akzeptieren dürfen:",
   "The BoG said it will strictly enforce compliance and that violators face sanctions and possible legal action under Act 723.": "Die BoG erklärte, die Einhaltung strikt durchzusetzen und dass Verstöße Sanktionen und mögliche rechtliche Schritte gemäß Gesetz 723 nach sich ziehen.",
   "The Business": "Das Unternehmen",

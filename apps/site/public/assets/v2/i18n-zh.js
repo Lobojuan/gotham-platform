@@ -2060,7 +2060,7 @@ window.GC_I18N.zh = {
   "The 1% COVID-19 levy and the VAT flat rate scheme are abolished, and NHIL and GETFund can now be claimed as input tax.": "1% COVID-19 附加费和增值税统一税率方案已废除，NHIL和GETFund现可作为进项税抵扣。",
   "The 1% COVID-19 levy and the VAT flat rate scheme were abolished from 1 January 2026.": "1% COVID-19 附加费和增值税统一税率方案已于 2026年1月1日 起废除。",
   "The 24-Hour Economy program and a new Afreximbank project facility target factories, logistics and export parks.": "24-小时经济计划和新的Afreximbank项目设施针对工厂、物流和出口园区。",
-  "The Bank of Ghana policy rate is 14%.": "加纳银行政策利率为 14%。",
+  "The Bank of Ghana policy rate is 11%.": "加纳银行政策利率为 11%。",
   "The BoG named the following as areas where residents may not quote, invoice or accept payment in foreign currency:": "BoG将以下地区列为居民不得以外币报价、开具发票或接受付款的范围：",
   "The BoG said it will strictly enforce compliance and that violators face sanctions and possible legal action under Act 723.": "BoG表示将严格执行合规，违规者将面临制裁及根据法案 723 可能的法律行动。",
   "The Business": "商业",

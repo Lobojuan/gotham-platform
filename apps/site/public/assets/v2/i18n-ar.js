@@ -2083,7 +2083,7 @@ window.GC_I18N.ar = {
   "The 1% COVID-19 levy and the VAT flat rate scheme are abolished, and NHIL and GETFund can now be claimed as input tax.": "تم إلغاء ضريبة COVID-19 بنسبة 1٪ ونظام معدل الضريبة الثابت للضريبة على القيمة المضافة، ويمكن الآن المطالبة بـ NHIL وGETFund كضريبة مدخلية.",
   "The 1% COVID-19 levy and the VAT flat rate scheme were abolished from 1 January 2026.": "تم إلغاء ضريبة 1٪ على كوفيد-19 ونظام معدل الضريبة الموحد اعتبارًا من 1 يناير 2026.",
   "The 24-Hour Economy program and a new Afreximbank project facility target factories, logistics and export parks.": "برنامج اقتصاد 24-ساعة ومرفق مشروع جديد من أفريكسيمبانك يستهدف المصانع ومناطق اللوجستيات ومتنزهات التصدير.",
-  "The Bank of Ghana policy rate is 14%.": "معدل السياسة النقدية لبنك غانا هو 14٪.",
+  "The Bank of Ghana policy rate is 11%.": "معدل السياسة النقدية لبنك غانا هو 11٪.",
   "The BoG named the following as areas where residents may not quote, invoice or accept payment in foreign currency:": "حدّد بنك غانا المناطق التي لا يجوز للمقيمين فيها الاقتباس أو الفوترة أو قبول الدفع بعملة أجنبية:",
   "The BoG said it will strictly enforce compliance and that violators face sanctions and possible legal action under Act 723.": "صرّح بنك غانا بأنه سيطبق الالتزام بصرامة وأن المخالفين سيواجهون عقوبات وإجراءات قانونية محتملة بموجب القانون 723.",
   "The Business": "الأعمال",

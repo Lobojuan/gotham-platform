@@ -977,7 +977,7 @@ $('#svc').innerHTML=services.map((s,i)=>`<article class="s">${s.new?'<span class
 const growth=[['ICT',30.9,1],['Oil & gas',21.4],['Services',8.0],['Whole economy',6.0],['Industry',4.3],['Agriculture',3.9]];
 const mx=32;
 $('#bars').innerHTML=growth.map(([n,v,h])=>`<div class="brow"><span>${n}</span><div class="btrack"><div class="bfill ${h?'hi':''}" style="width:${v/mx*100}%"></div></div><span class="v">+${v.toFixed(1)}%</span></div>`).join('');
-$('#ticker').innerHTML=[...growth,...growth].map(([n,v])=>`<span>${n} <b class="up">▲ ${v.toFixed(1)}%</b></span>`).join('')+'<span>Inflation <b>5.0%</b></span><span>Policy rate <b>14%</b></span>';
+$('#ticker').innerHTML=[...growth,...growth].map(([n,v])=>`<span>${n} <b class="up">▲ ${v.toFixed(1)}%</b></span>`).join('')+'<span>Inflation <b>5.0%</b></span><span>Policy rate <b>11%</b></span>';
 const exp=[['Gold',20.0,'#A9761F'],['Cocoa',3.8,'#6B4B2A'],['Oil',2.6,'#0F1B2D'],['Other',4.7,'#7C8795']];
 $('#stack').innerHTML=exp.map(([n,v,c])=>`<div style="flex:${v};background:${c}">${v>=3?Math.round(v/31.1*100)+'%':''}</div>`).join('');
 $('#legend').innerHTML=exp.map(([n,v,c])=>`<span><i style="background:${c}"></i>${n} <b class="num">$${v.toFixed(1)}bn</b></span>`).join('');
